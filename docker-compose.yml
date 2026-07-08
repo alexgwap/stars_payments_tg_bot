@@ -1,0 +1,7 @@
+services:
+  tgbot:
+    container_name: tg_bot
+    build:
+      context: .
+    env_file:
+      - .env
